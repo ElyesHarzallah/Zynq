@@ -1,0 +1,4 @@
+domain_path: C:/vitis_ws/AUfgabe2C/platform/zynq_fsbl/zynq_fsbl_bsp
+app_src_dir: E:\vivdao\2026.1\Vitis\data\embeddedsw\lib\sw_apps\zynq_fsbl
+template: zynq_fsbl
+lang: c
